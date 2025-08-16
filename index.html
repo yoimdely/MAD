@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAD — Make A Difference</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Inter+Tight:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <img src="assets/MAD.png" alt="MAD Logo" class="logo">
+        <span class="name">MAD <span class="tagline">Make A Difference</span></span>
+      </div>
+      <nav class="menu">
+        <a href="#services">Услуги</a>
+        <a href="#portfolio">Портфолио</a>
+        <a href="#process">Процесс</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Создаём сайты, которые меняют бизнес</h1>
+        <p class="subtitle">MAD — Make A Difference</p>
+        <a href="#contact" class="btn">Обсудить проект</a>
+      </div>
+    </section>
+
+    <section id="services" class="container section">
+      <h2>Наши услуги</h2>
+      <div class="cards">
+        <div class="card">Дизайн UX/UI</div>
+        <div class="card">Разработка сайтов</div>
+        <div class="card">SEO-продвижение</div>
+        <div class="card">Поддержка и аналитика</div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="container section">
+      <h2>Портфолио</h2>
+      <div class="portfolio-grid">
+        <img src="https://picsum.photos/500/300?random=1" alt="project">
+        <img src="https://picsum.photos/500/300?random=2" alt="project">
+        <img src="https://picsum.photos/500/300?random=3" alt="project">
+        <img src="https://picsum.photos/500/300?random=4" alt="project">
+      </div>
+    </section>
+
+    <section id="process" class="container section">
+      <h2>Как мы работаем</h2>
+      <ol class="process">
+        <li>Брифинг и стратегия</li>
+        <li>Прототип и дизайн</li>
+        <li>Разработка и тестирование</li>
+        <li>Запуск и поддержка</li>
+      </ol>
+    </section>
+
+    <section id="contact" class="container section">
+      <h2>Контакты</h2>
+      <form class="contact-form" action="mailto:hello@mad.studio" method="post" enctype="text/plain">
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="email" name="email" placeholder="Ваш email" required>
+        <textarea name="message" placeholder="Ваше сообщение"></textarea>
+        <button type="submit" class="btn">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> MAD — Make A Difference</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
